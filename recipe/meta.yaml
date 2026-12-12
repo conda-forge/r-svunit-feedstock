@@ -3,7 +3,7 @@
 
 package:
   name: r-svunit
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2aafcba0f4dcb9f4cb16c4af4d77b786a3f4b87c6b79537a1d4969e0c6576fd2
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
